@@ -1,0 +1,6 @@
+ASIN,Campaign,Ad Group,Clicks,Spend,Sales,Units,OrderDate
+B07XYZ1234,Sponsored Products,Fiction Thriller,100,50.00,200.00,5,2026-01-01
+B07XYZ1234,Sponsored Products,Fiction Thriller,50,25.00,100.00,3,2026-01-02
+B08ABC5678,Sponsored Brands,Nonfiction Self-Help,200,75.00,300.00,10,2026-01-01
+B08ABC5678,Sponsored Brands,Nonfiction Self-Help,75,30.00,150.00,4,2026-01-03
+B09DEF9012,Product Display,Poetry Collection,30,12.00,0.00,0,2026-01-01
