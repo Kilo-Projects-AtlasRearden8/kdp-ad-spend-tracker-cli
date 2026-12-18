@@ -1,0 +1,6 @@
+Problem: KDP authors manually tracking ad spend, clicks, and royalties in spreadsheets, leading to missed optimization opportunities and wasted ad budget due to lack of ACoS and break-even bid calculations
+Who: Self-published authors and KDP publishers who run Amazon Ads campaigns across multiple ASINs and need to track spend, clicks, and ROI
+Today: Authors use static Google Sheets or Excel templates that require manual data entry from Amazon ad reports, no automated ACoS calculation, no break-even bid suggestions, easy to abandon and become outdated
+Alternatives: (1) Google Sheets ad templates - lack automated ACoS computation and break-even bid formulas, require manual Amazon report exports; (2) Amazon Ads console - provides reports but no ACoS/break-even bid calculations, export is cumbersome and lacks CLI integration
+Why this wins: CLI-first approach, computes ACoS and break-even bids per ASIN, no API keys or secrets needed (reads CSV exports only), MIT licensed, small enough to finish and maintain, designed for authors not tech-savvy users
+VERDICT: BUILD
