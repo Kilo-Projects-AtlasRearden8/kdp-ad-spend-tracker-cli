@@ -1,6 +1,11 @@
-__pycache__/
-*.py[cod]
 *$py.class
-.pytest_cache/
+*.py[cod]
+*.pyc
 .coverage
-htmlcov/
+.env
+.env.*
+.pytest_cache/
+.venv/
+__pycache__/
+dist/*.tmp
+htmlcov/node_modules/
